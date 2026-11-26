@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Node / Frontend dependencies & build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+dist/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local databases & runtime state
+backend/healthcare.db
+*.db
+*.sqlite3
+*.log
+
+# Raw large dataset archive dump folder (591MB fitbit minute/second dumps)
+Dataset/
+
+# Operating System & IDE
+.DS_Store
+*/.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+.env
+.env.local

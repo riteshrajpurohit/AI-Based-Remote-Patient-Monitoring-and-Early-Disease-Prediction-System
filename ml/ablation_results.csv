@@ -1,0 +1,4 @@
+experiment,feature_count,accuracy,accuracy_std,precision,precision_std,recall,recall_std,f1_score,f1_score_std,roc_auc,roc_auc_std
+Experiment 1 (Current Data Only),9,0.9911,0.0011,0.9943,0.0052,0.9007,0.0151,0.9451,0.007,0.9913,0.0035
+Experiment 2 (Current + Trend),19,0.9914,0.0008,0.9958,0.0056,0.9033,0.0127,0.9472,0.0055,0.9944,0.0033
+Experiment 3 (Current + Trend + Personal Baseline),34,0.992,0.001,0.9986,0.0029,0.9072,0.0112,0.9507,0.0066,0.9953,0.0027

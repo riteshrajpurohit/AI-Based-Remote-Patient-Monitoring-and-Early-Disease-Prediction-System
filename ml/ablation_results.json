@@ -1,0 +1,44 @@
+[
+  {
+    "experiment": "Experiment 1 (Current Data Only)",
+    "feature_count": 9,
+    "accuracy": 0.9911,
+    "accuracy_std": 0.0011,
+    "precision": 0.9943,
+    "precision_std": 0.0052,
+    "recall": 0.9007,
+    "recall_std": 0.0151,
+    "f1_score": 0.9451,
+    "f1_score_std": 0.007,
+    "roc_auc": 0.9913,
+    "roc_auc_std": 0.0035
+  },
+  {
+    "experiment": "Experiment 2 (Current + Trend)",
+    "feature_count": 19,
+    "accuracy": 0.9914,
+    "accuracy_std": 0.0008,
+    "precision": 0.9958,
+    "precision_std": 0.0056,
+    "recall": 0.9033,
+    "recall_std": 0.0127,
+    "f1_score": 0.9472,
+    "f1_score_std": 0.0055,
+    "roc_auc": 0.9944,
+    "roc_auc_std": 0.0033
+  },
+  {
+    "experiment": "Experiment 3 (Current + Trend + Personal Baseline)",
+    "feature_count": 34,
+    "accuracy": 0.992,
+    "accuracy_std": 0.001,
+    "precision": 0.9986,
+    "precision_std": 0.0029,
+    "recall": 0.9072,
+    "recall_std": 0.0112,
+    "f1_score": 0.9507,
+    "f1_score_std": 0.0066,
+    "roc_auc": 0.9953,
+    "roc_auc_std": 0.0027
+  }
+]
